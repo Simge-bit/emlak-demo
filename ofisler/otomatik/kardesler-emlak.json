@@ -1,0 +1,220 @@
+{
+ "klasor": "kardesler-emlak",
+ "sablon": "klasik",
+ "ortak_gorsel": true,
+ "ofis": {
+  "ad": "Kardeşler Emlak",
+  "kisa": "Kardeşler",
+  "telefon": "0532 284 89 67",
+  "whatsapp": "905322848967",
+  "eposta": "",
+  "adres": "Yavuz Selim Mah., Eyyubi Caddesi, Pendik, İstanbul",
+  "yetki": "",
+  "renk": "#6B3E26",
+  "temsili": true,
+  "kapak": "img/ev-catili.jpg",
+  "tanitim": "Kardeşler Emlak, Pendik merkezli olarak konut, işyeri ve arsa alım satım ve kiralama süreçlerinde danışmanlık hizmeti vermektedir.",
+  "hakkinda": "Pendik ve çevresindeki portföyümüzle alıcı, satıcı ve kiracılara hizmet sunmaktayız.",
+  "aciklama": "Pendik ve çevresinde satılık ve kiralık daire, işyeri ve arsa ilanları.",
+  "demoNot": "Bu sayfa Kardeşler Emlak için hazırlanmış bir tasarım önizlemesidir. İlanlar ve fotoğraflar temsilidir.",
+  "saatler": "Pazartesi - Cumartesi, 09.00 - 19.00"
+ },
+ "ofisler": [
+  {
+   "sehir": "Pendik",
+   "adres": "Yavuz Selim Mah., Eyyubi Caddesi, Pendik, İstanbul",
+   "tel": "0532 284 89 67",
+   "lat": 40.95185,
+   "lng": 29.28123
+  }
+ ],
+ "danismanlar": [],
+ "istatistik": [],
+ "tarihce": [],
+ "yazilar": [],
+ "ilanlar": [
+  {
+   "id": "ilan-1",
+   "baslik": "Yavuz Selim'de Satılık 3+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "İstanbul",
+   "ilce": "Pendik",
+   "mahalle": "Yavuz Selim",
+   "fiyat": 6050000,
+   "m2": 113,
+   "kat": "2. kat",
+   "yas": 2,
+   "aciklama": "Asansörlü binada, ara katta 113 m² 3+1 daire. Ebeveyn banyolu ve kapalı otoparklıdır. Toplu ulaşıma ve okullara yakındır.",
+   "gorseller": [
+    "img/ic-gri-salon.jpg",
+    "img/ic-cam-merdiven.jpg"
+   ],
+   "lat": 40.95785,
+   "lng": 29.27753,
+   "oda": "3+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-2",
+   "baslik": "Yavuz Selim'de Satılık 2+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "İstanbul",
+   "ilce": "Pendik",
+   "mahalle": "Yavuz Selim",
+   "fiyat": 6100000,
+   "m2": 102,
+   "kat": "5. kat",
+   "yas": 6,
+   "aciklama": "Bakımlı binada 102 m² 2+1 daire. Doğalgaz kombili ve balkonludur. Krediye uygundur.",
+   "gorseller": [
+    "img/ic-bitkili-salon.jpg",
+    "img/ic-yemek.jpg"
+   ],
+   "lat": 40.95384,
+   "lng": 29.28216,
+   "oda": "2+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-3",
+   "baslik": "Yavuz Selim'de Satılık 4+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "İstanbul",
+   "ilce": "Pendik",
+   "mahalle": "Yavuz Selim",
+   "fiyat": 11750000,
+   "m2": 166,
+   "kat": "3. kat",
+   "yas": 4,
+   "aciklama": "Site içinde 166 m² 4+1 daire. Geniş salon, iki banyo ve kapalı otopark bulunmaktadır.",
+   "gorseller": [
+    "img/ic-ahsap-salon.jpg",
+    "img/ic-beyaz-yatak.jpg"
+   ],
+   "lat": 40.95002,
+   "lng": 29.28806,
+   "oda": "4+1",
+   "banyo": 2,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-4",
+   "baslik": "Yavuz Selim'de Kiralık 2+1 Daire",
+   "tip": "Kiralık",
+   "kategori": "Daire",
+   "il": "İstanbul",
+   "ilce": "Pendik",
+   "mahalle": "Yavuz Selim",
+   "fiyat": 25500,
+   "m2": 88,
+   "kat": "3. kat",
+   "yas": 2,
+   "aciklama": "Ana caddeye yakın, 88 m² 2+1 daire. Doğalgaz kombili, aileye kiralıktır.",
+   "gorseller": [
+    "img/ic-genis-salon.jpg",
+    "img/ic-mutfak.jpg"
+   ],
+   "lat": 40.95413,
+   "lng": 29.28056,
+   "oda": "2+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)",
+   "aidat": 800
+  },
+  {
+   "id": "ilan-5",
+   "baslik": "Yavuz Selim'de Satılık 1+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "İstanbul",
+   "ilce": "Pendik",
+   "mahalle": "Yavuz Selim",
+   "fiyat": 4250000,
+   "m2": 66,
+   "kat": "6. kat",
+   "yas": 2,
+   "aciklama": "Yeni binada 66 m² 1+1 daire. Kira getirisi yüksek, yatırıma uygundur.",
+   "gorseller": [
+    "img/ic-sari-koltuk.jpg",
+    "img/ic-beyaz-mutfak.jpg"
+   ],
+   "lat": 40.95828,
+   "lng": 29.29031,
+   "oda": "1+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-6",
+   "baslik": "Yavuz Selim'de Kiralık 3+1 Daire",
+   "tip": "Kiralık",
+   "kategori": "Daire",
+   "il": "İstanbul",
+   "ilce": "Pendik",
+   "mahalle": "Yavuz Selim",
+   "fiyat": 46500,
+   "m2": 144,
+   "kat": "5. kat",
+   "yas": 8,
+   "aciklama": "Asansörlü binada 144 m² 3+1 daire. Aydınlık ve geniş balkonludur.",
+   "gorseller": [
+    "img/ic-moda-salon.jpg",
+    "img/ic-cam-merdiven.jpg"
+   ],
+   "lat": 40.95982,
+   "lng": 29.27549,
+   "oda": "3+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)",
+   "aidat": 600
+  },
+  {
+   "id": "ilan-7",
+   "baslik": "Yavuz Selim'de Satılık Dükkan",
+   "tip": "Satılık",
+   "kategori": "Dükkan",
+   "il": "İstanbul",
+   "ilce": "Pendik",
+   "mahalle": "Yavuz Selim",
+   "fiyat": 4150000,
+   "m2": 67,
+   "kat": "Zemin kat",
+   "yas": 17,
+   "aciklama": "Cadde üzerinde, vitrin cepheli 67 m² dükkan. Kiracılıdır, yatırıma uygundur.",
+   "gorseller": [
+    "img/ic-urla-salon.jpg",
+    "img/ic-yemek.jpg"
+   ],
+   "lat": 40.94847,
+   "lng": 29.28471
+  },
+  {
+   "id": "ilan-8",
+   "baslik": "Yavuz Selim'de Satılık 3+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "İstanbul",
+   "ilce": "Pendik",
+   "mahalle": "Yavuz Selim",
+   "fiyat": 8250000,
+   "m2": 130,
+   "kat": "5. kat",
+   "yas": 12,
+   "aciklama": "Yeni yapılmış binada 130 m² 3+1 daire. Ankastre mutfak ve kapalı otopark mevcuttur.",
+   "gorseller": [
+    "img/ic-bebek-salon.jpg",
+    "img/ic-beyaz-yatak.jpg"
+   ],
+   "lat": 40.94993,
+   "lng": 29.28479,
+   "oda": "3+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  }
+ ]
+}

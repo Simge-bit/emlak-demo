@@ -1143,5 +1143,80 @@
   "osm": "node/11107043227",
   "klasor": "sandalcioglu-emlak-gayrimenkul",
   "tarih": "2026-11-27"
+ },
+ {
+  "osm": "node/8403439111",
+  "klasor": "subasi-emlak-gayrimenkul-danismanlik",
+  "tarih": "2026-11-30"
+ },
+ {
+  "osm": "node/5329311019",
+  "klasor": "kardesler-emlak",
+  "tarih": "2026-11-30"
+ },
+ {
+  "osm": "node/5081264708",
+  "klasor": "yazici-emlak",
+  "tarih": "2026-11-30"
+ },
+ {
+  "osm": "node/5605434172",
+  "klasor": "merve-emlak-satis-ofisi",
+  "tarih": "2026-11-30"
+ },
+ {
+  "osm": "node/12532031874",
+  "klasor": "gurbet-gayrimenkul",
+  "tarih": "2026-11-30"
+ },
+ {
+  "osm": "node/5667689755",
+  "klasor": "istanbul-yapi-emlak",
+  "tarih": "2026-11-30"
+ },
+ {
+  "osm": "node/7409433418",
+  "klasor": "genc-orhan-emlak",
+  "tarih": "2026-11-30"
+ },
+ {
+  "osm": "node/7409433397",
+  "klasor": "kapadokya-emlak",
+  "tarih": "2026-11-30"
+ },
+ {
+  "osm": "node/6001706066",
+  "klasor": "guntay-gayrimenkul",
+  "tarih": "2026-11-30"
+ },
+ {
+  "osm": "node/5329337462",
+  "klasor": "dogan-emlak",
+  "tarih": "2026-11-30"
+ },
+ {
+  "osm": "node/5329311633",
+  "klasor": "insaat-emlak",
+  "tarih": "2026-11-30"
+ },
+ {
+  "osm": "node/5975666980",
+  "klasor": "can-kardesler-emlak-gayrimenkul-danismanligi",
+  "tarih": "2026-11-30"
+ },
+ {
+  "osm": "node/5081264703",
+  "klasor": "guven-emlak",
+  "tarih": "2026-11-30"
+ },
+ {
+  "osm": "node/8707830810",
+  "klasor": "kurtoglu-emlak-677",
+  "tarih": "2026-11-30"
+ },
+ {
+  "osm": "node/7511929985",
+  "klasor": "evyapi-insaat-emlak",
+  "tarih": "2026-11-30"
  }
 ]

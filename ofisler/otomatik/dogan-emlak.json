@@ -1,0 +1,220 @@
+{
+ "klasor": "dogan-emlak",
+ "sablon": "klasik",
+ "ortak_gorsel": true,
+ "ofis": {
+  "ad": "Doğan Emlak",
+  "kisa": "Doğan",
+  "telefon": "0532 372 44 88",
+  "whatsapp": "905323724488",
+  "eposta": "",
+  "adres": "Mimar Sinan Mah., Mimar sinan caddesi, Sultanbeyli, İstanbul",
+  "yetki": "",
+  "renk": "#1F2D5C",
+  "temsili": true,
+  "kapak": "img/ev-havuzlu-villa.jpg",
+  "tanitim": "Doğan Emlak, Sultanbeyli merkezli olarak konut, işyeri ve arsa alım satım ve kiralama süreçlerinde danışmanlık hizmeti vermektedir.",
+  "hakkinda": "Sultanbeyli ve çevresindeki portföyümüzle alıcı, satıcı ve kiracılara hizmet sunmaktayız.",
+  "aciklama": "Sultanbeyli ve çevresinde satılık ve kiralık daire, işyeri ve arsa ilanları.",
+  "demoNot": "Bu sayfa Doğan Emlak için hazırlanmış bir tasarım önizlemesidir. İlanlar ve fotoğraflar temsilidir.",
+  "saatler": "Pazartesi - Cumartesi, 09.00 - 19.00"
+ },
+ "ofisler": [
+  {
+   "sehir": "Sultanbeyli",
+   "adres": "Mimar Sinan Mah., Mimar sinan caddesi, Sultanbeyli, İstanbul",
+   "tel": "0532 372 44 88",
+   "lat": 41.00224,
+   "lng": 29.2662
+  }
+ ],
+ "danismanlar": [],
+ "istatistik": [],
+ "tarihce": [],
+ "yazilar": [],
+ "ilanlar": [
+  {
+   "id": "ilan-1",
+   "baslik": "Mimar Sinan'da Satılık 3+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "İstanbul",
+   "ilce": "Sultanbeyli",
+   "mahalle": "Mimar Sinan",
+   "fiyat": 7600000,
+   "m2": 128,
+   "kat": "1. kat",
+   "yas": 7,
+   "aciklama": "Asansörlü binada, ara katta 128 m² 3+1 daire. Ebeveyn banyolu ve kapalı otoparklıdır. Toplu ulaşıma ve okullara yakındır.",
+   "gorseller": [
+    "img/ic-sari-koltuk.jpg",
+    "img/ic-yemek.jpg"
+   ],
+   "lat": 41.00182,
+   "lng": 29.25699,
+   "oda": "3+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-2",
+   "baslik": "Yenidoğan'da Satılık 2+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "İstanbul",
+   "ilce": "Sultanbeyli",
+   "mahalle": "Yenidoğan",
+   "fiyat": 6950000,
+   "m2": 99,
+   "kat": "6. kat",
+   "yas": 6,
+   "aciklama": "Bakımlı binada 99 m² 2+1 daire. Doğalgaz kombili ve balkonludur. Krediye uygundur.",
+   "gorseller": [
+    "img/ic-urla-salon.jpg",
+    "img/ic-mutfak.jpg"
+   ],
+   "lat": 41.00358,
+   "lng": 29.25855,
+   "oda": "2+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-3",
+   "baslik": "Safa'da Satılık 4+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "İstanbul",
+   "ilce": "Sultanbeyli",
+   "mahalle": "Safa",
+   "fiyat": 10500000,
+   "m2": 177,
+   "kat": "3. kat",
+   "yas": 7,
+   "aciklama": "Site içinde 177 m² 4+1 daire. Geniş salon, iki banyo ve kapalı otopark bulunmaktadır.",
+   "gorseller": [
+    "img/ic-bitkili-salon.jpg",
+    "img/ic-cam-merdiven.jpg"
+   ],
+   "lat": 41.00558,
+   "lng": 29.2657,
+   "oda": "4+1",
+   "banyo": 2,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-4",
+   "baslik": "Yunus Emre'de Kiralık 2+1 Daire",
+   "tip": "Kiralık",
+   "kategori": "Daire",
+   "il": "İstanbul",
+   "ilce": "Sultanbeyli",
+   "mahalle": "Yunus Emre",
+   "fiyat": 27000,
+   "m2": 82,
+   "kat": "2. kat",
+   "yas": 15,
+   "aciklama": "Ana caddeye yakın, 82 m² 2+1 daire. Doğalgaz kombili, aileye kiralıktır.",
+   "gorseller": [
+    "img/ic-bebek-salon.jpg",
+    "img/ic-beyaz-yatak.jpg"
+   ],
+   "lat": 40.99457,
+   "lng": 29.26059,
+   "oda": "2+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)",
+   "aidat": 450
+  },
+  {
+   "id": "ilan-5",
+   "baslik": "Mevlana'da Satılık 1+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "İstanbul",
+   "ilce": "Sultanbeyli",
+   "mahalle": "Mevlana",
+   "fiyat": 3350000,
+   "m2": 62,
+   "kat": "5. kat",
+   "yas": 6,
+   "aciklama": "Yeni binada 62 m² 1+1 daire. Kira getirisi yüksek, yatırıma uygundur.",
+   "gorseller": [
+    "img/ic-moda-salon.jpg",
+    "img/ic-beyaz-mutfak.jpg"
+   ],
+   "lat": 41.00868,
+   "lng": 29.25679,
+   "oda": "1+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-6",
+   "baslik": "Mimar Sinan'da Kiralık 3+1 Daire",
+   "tip": "Kiralık",
+   "kategori": "Daire",
+   "il": "İstanbul",
+   "ilce": "Sultanbeyli",
+   "mahalle": "Mimar Sinan",
+   "fiyat": 41000,
+   "m2": 138,
+   "kat": "3. kat",
+   "yas": 9,
+   "aciklama": "Asansörlü binada 138 m² 3+1 daire. Aydınlık ve geniş balkonludur.",
+   "gorseller": [
+    "img/ic-genis-salon.jpg",
+    "img/ic-yemek.jpg"
+   ],
+   "lat": 41.00416,
+   "lng": 29.2671,
+   "oda": "3+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)",
+   "aidat": 1150
+  },
+  {
+   "id": "ilan-7",
+   "baslik": "Yenidoğan'da Satılık Dükkan",
+   "tip": "Satılık",
+   "kategori": "Dükkan",
+   "il": "İstanbul",
+   "ilce": "Sultanbeyli",
+   "mahalle": "Yenidoğan",
+   "fiyat": 4700000,
+   "m2": 64,
+   "kat": "Zemin kat",
+   "yas": 13,
+   "aciklama": "Cadde üzerinde, vitrin cepheli 64 m² dükkan. Kiracılıdır, yatırıma uygundur.",
+   "gorseller": [
+    "img/ic-gri-salon.jpg",
+    "img/ic-mutfak.jpg"
+   ],
+   "lat": 41.00765,
+   "lng": 29.27115
+  },
+  {
+   "id": "ilan-8",
+   "baslik": "Safa'da Satılık 3+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "İstanbul",
+   "ilce": "Sultanbeyli",
+   "mahalle": "Safa",
+   "fiyat": 8950000,
+   "m2": 126,
+   "kat": "3. kat",
+   "yas": 4,
+   "aciklama": "Yeni yapılmış binada 126 m² 3+1 daire. Ankastre mutfak ve kapalı otopark mevcuttur.",
+   "gorseller": [
+    "img/ic-ahsap-salon.jpg",
+    "img/ic-cam-merdiven.jpg"
+   ],
+   "lat": 41.00223,
+   "lng": 29.26291,
+   "oda": "3+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  }
+ ]
+}
