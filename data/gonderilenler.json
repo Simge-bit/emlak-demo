@@ -1218,5 +1218,80 @@
   "osm": "node/7511929985",
   "klasor": "evyapi-insaat-emlak",
   "tarih": "2026-11-30"
+ },
+ {
+  "osm": "node/10972477927",
+  "klasor": "ozbir-insaat-emlak",
+  "tarih": "2026-12-02"
+ },
+ {
+  "osm": "node/7409433385",
+  "klasor": "as-insaat-emlak",
+  "tarih": "2026-12-02"
+ },
+ {
+  "osm": "node/5081264675",
+  "klasor": "takdir-gayrimenkul-danismaligi",
+  "tarih": "2026-12-02"
+ },
+ {
+  "osm": "node/5100823695",
+  "klasor": "bereket-gayrimenkul-ve-turizm",
+  "tarih": "2026-12-02"
+ },
+ {
+  "osm": "node/9422398009",
+  "klasor": "oz-guven-gayrimenkul",
+  "tarih": "2026-12-02"
+ },
+ {
+  "osm": "node/9966473019",
+  "klasor": "ns-emlak-gayrimenkul",
+  "tarih": "2026-12-02"
+ },
+ {
+  "osm": "node/7487642901",
+  "klasor": "zeki-kaya-ins-emlak",
+  "tarih": "2026-12-02"
+ },
+ {
+  "osm": "node/12062127722",
+  "klasor": "emre-emlak",
+  "tarih": "2026-12-02"
+ },
+ {
+  "osm": "node/5667659283",
+  "klasor": "sakarya-emlak",
+  "tarih": "2026-12-02"
+ },
+ {
+  "osm": "node/4789422483",
+  "klasor": "akgul-emlak",
+  "tarih": "2026-12-02"
+ },
+ {
+  "osm": "node/5081610970",
+  "klasor": "nur-emlak",
+  "tarih": "2026-12-02"
+ },
+ {
+  "osm": "node/5329310994",
+  "klasor": "reis-ogullari-insaat-ve-emlak",
+  "tarih": "2026-12-02"
+ },
+ {
+  "osm": "node/5667618703",
+  "klasor": "topkapi-emlak",
+  "tarih": "2026-12-02"
+ },
+ {
+  "osm": "node/5167271853",
+  "klasor": "dost-emlak",
+  "tarih": "2026-12-02"
+ },
+ {
+  "osm": "node/5542891444",
+  "klasor": "siteemlak",
+  "tarih": "2026-12-02"
  }
 ]

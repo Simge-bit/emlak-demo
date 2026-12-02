@@ -1,0 +1,220 @@
+{
+ "klasor": "ns-emlak-gayrimenkul",
+ "sablon": "klasik",
+ "ortak_gorsel": true,
+ "ofis": {
+  "ad": "NS Emlak Gayrimenkul",
+  "kisa": "NS",
+  "telefon": "0533 281 00 52",
+  "whatsapp": "905332810052",
+  "eposta": "",
+  "adres": "Alikahya Fatih Mah., İzmit, Kocaeli",
+  "yetki": "",
+  "renk": "#1F2D5C",
+  "temsili": true,
+  "kapak": "img/ev-modern-villa.jpg",
+  "tanitim": "NS Emlak Gayrimenkul, İzmit merkezli olarak konut, işyeri ve arsa alım satım ve kiralama süreçlerinde danışmanlık hizmeti vermektedir.",
+  "hakkinda": "İzmit ve çevresindeki portföyümüzle alıcı, satıcı ve kiracılara hizmet sunmaktayız.",
+  "aciklama": "İzmit ve çevresinde satılık ve kiralık daire, işyeri ve arsa ilanları.",
+  "demoNot": "Bu sayfa NS Emlak Gayrimenkul için hazırlanmış bir tasarım önizlemesidir. İlanlar ve fotoğraflar temsilidir.",
+  "saatler": "Pazartesi - Cumartesi, 09.00 - 19.00"
+ },
+ "ofisler": [
+  {
+   "sehir": "İzmit",
+   "adres": "Alikahya Fatih Mah., İzmit, Kocaeli",
+   "tel": "0533 281 00 52",
+   "lat": 40.7717,
+   "lng": 29.99316
+  }
+ ],
+ "danismanlar": [],
+ "istatistik": [],
+ "tarihce": [],
+ "yazilar": [],
+ "ilanlar": [
+  {
+   "id": "ilan-1",
+   "baslik": "Alikahya Fatih'te Satılık 3+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "Kocaeli",
+   "ilce": "İzmit",
+   "mahalle": "Alikahya Fatih",
+   "fiyat": 3600000,
+   "m2": 116,
+   "kat": "6. kat",
+   "yas": 6,
+   "aciklama": "Asansörlü binada, ara katta 116 m² 3+1 daire. Ebeveyn banyolu ve kapalı otoparklıdır. Toplu ulaşıma ve okullara yakındır.",
+   "gorseller": [
+    "img/ic-bitkili-salon.jpg",
+    "img/ic-yemek.jpg"
+   ],
+   "lat": 40.76591,
+   "lng": 29.99534,
+   "oda": "3+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-2",
+   "baslik": "Alikahya'da Satılık 2+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "Kocaeli",
+   "ilce": "İzmit",
+   "mahalle": "Alikahya",
+   "fiyat": 2650000,
+   "m2": 90,
+   "kat": "5. kat",
+   "yas": 5,
+   "aciklama": "Bakımlı binada 90 m² 2+1 daire. Doğalgaz kombili ve balkonludur. Krediye uygundur.",
+   "gorseller": [
+    "img/ic-bebek-salon.jpg",
+    "img/ic-beyaz-yatak.jpg"
+   ],
+   "lat": 40.77568,
+   "lng": 29.99362,
+   "oda": "2+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-3",
+   "baslik": "Yahyakaptan'da Satılık 4+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "Kocaeli",
+   "ilce": "İzmit",
+   "mahalle": "Yahyakaptan",
+   "fiyat": 5850000,
+   "m2": 159,
+   "kat": "6. kat",
+   "yas": 12,
+   "aciklama": "Site içinde 159 m² 4+1 daire. Geniş salon, iki banyo ve kapalı otopark bulunmaktadır.",
+   "gorseller": [
+    "img/ic-genis-salon.jpg",
+    "img/ic-cam-merdiven.jpg"
+   ],
+   "lat": 40.77491,
+   "lng": 30.00013,
+   "oda": "4+1",
+   "banyo": 2,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-4",
+   "baslik": "Karadenizliler'de Kiralık 2+1 Daire",
+   "tip": "Kiralık",
+   "kategori": "Daire",
+   "il": "Kocaeli",
+   "ilce": "İzmit",
+   "mahalle": "Karadenizliler",
+   "fiyat": 17000,
+   "m2": 86,
+   "kat": "2. kat",
+   "yas": 13,
+   "aciklama": "Ana caddeye yakın, 86 m² 2+1 daire. Doğalgaz kombili, aileye kiralıktır.",
+   "gorseller": [
+    "img/ic-moda-salon.jpg",
+    "img/ic-mutfak.jpg"
+   ],
+   "lat": 40.77905,
+   "lng": 29.99717,
+   "oda": "2+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)",
+   "aidat": 600
+  },
+  {
+   "id": "ilan-5",
+   "baslik": "Fevzi Çakmak'ta Satılık 1+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "Kocaeli",
+   "ilce": "İzmit",
+   "mahalle": "Fevzi Çakmak",
+   "fiyat": 1950000,
+   "m2": 59,
+   "kat": "3. kat",
+   "yas": 2,
+   "aciklama": "Yeni binada 59 m² 1+1 daire. Kira getirisi yüksek, yatırıma uygundur.",
+   "gorseller": [
+    "img/ic-sari-koltuk.jpg",
+    "img/ic-beyaz-mutfak.jpg"
+   ],
+   "lat": 40.7698,
+   "lng": 29.98933,
+   "oda": "1+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-6",
+   "baslik": "Alikahya Fatih'te Kiralık 3+1 Daire",
+   "tip": "Kiralık",
+   "kategori": "Daire",
+   "il": "Kocaeli",
+   "ilce": "İzmit",
+   "mahalle": "Alikahya Fatih",
+   "fiyat": 28000,
+   "m2": 128,
+   "kat": "4. kat",
+   "yas": 14,
+   "aciklama": "Asansörlü binada 128 m² 3+1 daire. Aydınlık ve geniş balkonludur.",
+   "gorseller": [
+    "img/ic-gri-salon.jpg",
+    "img/ic-yemek.jpg"
+   ],
+   "lat": 40.77627,
+   "lng": 30.00065,
+   "oda": "3+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)",
+   "aidat": 500
+  },
+  {
+   "id": "ilan-7",
+   "baslik": "Alikahya'da Satılık Dükkan",
+   "tip": "Satılık",
+   "kategori": "Dükkan",
+   "il": "Kocaeli",
+   "ilce": "İzmit",
+   "mahalle": "Alikahya",
+   "fiyat": 3000000,
+   "m2": 71,
+   "kat": "Zemin kat",
+   "yas": 2,
+   "aciklama": "Cadde üzerinde, vitrin cepheli 71 m² dükkan. Kiracılıdır, yatırıma uygundur.",
+   "gorseller": [
+    "img/ic-ahsap-salon.jpg",
+    "img/ic-beyaz-yatak.jpg"
+   ],
+   "lat": 40.77148,
+   "lng": 29.9929
+  },
+  {
+   "id": "ilan-8",
+   "baslik": "Yahyakaptan'da Satılık 3+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "Kocaeli",
+   "ilce": "İzmit",
+   "mahalle": "Yahyakaptan",
+   "fiyat": 4900000,
+   "m2": 131,
+   "kat": "1. kat",
+   "yas": 12,
+   "aciklama": "Yeni yapılmış binada 131 m² 3+1 daire. Ankastre mutfak ve kapalı otopark mevcuttur.",
+   "gorseller": [
+    "img/ic-urla-salon.jpg",
+    "img/ic-cam-merdiven.jpg"
+   ],
+   "lat": 40.77425,
+   "lng": 29.99008,
+   "oda": "3+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  }
+ ]
+}
