@@ -1,0 +1,220 @@
+{
+ "klasor": "altunay-emlak-ve-insaat",
+ "sablon": "klasik",
+ "ortak_gorsel": true,
+ "ofis": {
+  "ad": "Altunay Emlak Ve İnşaat",
+  "kisa": "Altunay",
+  "telefon": "0216 419 22 70",
+  "whatsapp": "",
+  "eposta": "",
+  "adres": "Mehmet Akif Mah., Gün caddesi, Sultanbeyli, İstanbul",
+  "yetki": "",
+  "renk": "#5B2A86",
+  "temsili": true,
+  "kapak": "img/ev-beyaz-villa.jpg",
+  "tanitim": "Altunay Emlak Ve İnşaat, Sultanbeyli merkezli olarak konut, işyeri ve arsa alım satım ve kiralama süreçlerinde danışmanlık hizmeti vermektedir.",
+  "hakkinda": "Sultanbeyli ve çevresindeki portföyümüzle alıcı, satıcı ve kiracılara hizmet sunmaktayız.",
+  "aciklama": "Sultanbeyli ve çevresinde satılık ve kiralık daire, işyeri ve arsa ilanları.",
+  "demoNot": "Bu sayfa Altunay Emlak Ve İnşaat için hazırlanmış bir tasarım önizlemesidir. İlanlar ve fotoğraflar temsilidir.",
+  "saatler": "Pazartesi - Cumartesi, 09.00 - 19.00"
+ },
+ "ofisler": [
+  {
+   "sehir": "Sultanbeyli",
+   "adres": "Mehmet Akif Mah., Gün caddesi, Sultanbeyli, İstanbul",
+   "tel": "0216 419 22 70",
+   "lat": 40.96537,
+   "lng": 29.2697
+  }
+ ],
+ "danismanlar": [],
+ "istatistik": [],
+ "tarihce": [],
+ "yazilar": [],
+ "ilanlar": [
+  {
+   "id": "ilan-1",
+   "baslik": "Mehmet Akif'te Satılık 3+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "İstanbul",
+   "ilce": "Sultanbeyli",
+   "mahalle": "Mehmet Akif",
+   "fiyat": 8500000,
+   "m2": 128,
+   "kat": "4. kat",
+   "yas": 2,
+   "aciklama": "Asansörlü binada, ara katta 128 m² 3+1 daire. Ebeveyn banyolu ve kapalı otoparklıdır. Toplu ulaşıma ve okullara yakındır.",
+   "gorseller": [
+    "img/ic-genis-salon.jpg",
+    "img/ic-cam-merdiven.jpg"
+   ],
+   "lat": 40.9626,
+   "lng": 29.27752,
+   "oda": "3+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-2",
+   "baslik": "Mehmet Akif'te Satılık 2+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "İstanbul",
+   "ilce": "Sultanbeyli",
+   "mahalle": "Mehmet Akif",
+   "fiyat": 7100000,
+   "m2": 104,
+   "kat": "5. kat",
+   "yas": 17,
+   "aciklama": "Bakımlı binada 104 m² 2+1 daire. Doğalgaz kombili ve balkonludur. Krediye uygundur.",
+   "gorseller": [
+    "img/ic-ahsap-salon.jpg",
+    "img/ic-mutfak.jpg"
+   ],
+   "lat": 40.96408,
+   "lng": 29.26062,
+   "oda": "2+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-3",
+   "baslik": "Mehmet Akif'te Satılık 4+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "İstanbul",
+   "ilce": "Sultanbeyli",
+   "mahalle": "Mehmet Akif",
+   "fiyat": 10400000,
+   "m2": 186,
+   "kat": "1. kat",
+   "yas": 7,
+   "aciklama": "Site içinde 186 m² 4+1 daire. Geniş salon, iki banyo ve kapalı otopark bulunmaktadır.",
+   "gorseller": [
+    "img/ic-urla-salon.jpg",
+    "img/ic-yemek.jpg"
+   ],
+   "lat": 40.97057,
+   "lng": 29.26603,
+   "oda": "4+1",
+   "banyo": 2,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-4",
+   "baslik": "Mehmet Akif'te Kiralık 2+1 Daire",
+   "tip": "Kiralık",
+   "kategori": "Daire",
+   "il": "İstanbul",
+   "ilce": "Sultanbeyli",
+   "mahalle": "Mehmet Akif",
+   "fiyat": 26500,
+   "m2": 84,
+   "kat": "3. kat",
+   "yas": 6,
+   "aciklama": "Ana caddeye yakın, 84 m² 2+1 daire. Doğalgaz kombili, aileye kiralıktır.",
+   "gorseller": [
+    "img/ic-gri-salon.jpg",
+    "img/ic-beyaz-mutfak.jpg"
+   ],
+   "lat": 40.96419,
+   "lng": 29.26383,
+   "oda": "2+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)",
+   "aidat": 750
+  },
+  {
+   "id": "ilan-5",
+   "baslik": "Mehmet Akif'te Satılık 1+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "İstanbul",
+   "ilce": "Sultanbeyli",
+   "mahalle": "Mehmet Akif",
+   "fiyat": 3850000,
+   "m2": 58,
+   "kat": "6. kat",
+   "yas": 3,
+   "aciklama": "Yeni binada 58 m² 1+1 daire. Kira getirisi yüksek, yatırıma uygundur.",
+   "gorseller": [
+    "img/ic-sari-koltuk.jpg",
+    "img/ic-beyaz-yatak.jpg"
+   ],
+   "lat": 40.96265,
+   "lng": 29.25991,
+   "oda": "1+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-6",
+   "baslik": "Mehmet Akif'te Kiralık 3+1 Daire",
+   "tip": "Kiralık",
+   "kategori": "Daire",
+   "il": "İstanbul",
+   "ilce": "Sultanbeyli",
+   "mahalle": "Mehmet Akif",
+   "fiyat": 42000,
+   "m2": 123,
+   "kat": "5. kat",
+   "yas": 12,
+   "aciklama": "Asansörlü binada 123 m² 3+1 daire. Aydınlık ve geniş balkonludur.",
+   "gorseller": [
+    "img/ic-moda-salon.jpg",
+    "img/ic-cam-merdiven.jpg"
+   ],
+   "lat": 40.96018,
+   "lng": 29.27246,
+   "oda": "3+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)",
+   "aidat": 900
+  },
+  {
+   "id": "ilan-7",
+   "baslik": "Mehmet Akif'te Satılık Dükkan",
+   "tip": "Satılık",
+   "kategori": "Dükkan",
+   "il": "İstanbul",
+   "ilce": "Sultanbeyli",
+   "mahalle": "Mehmet Akif",
+   "fiyat": 5750000,
+   "m2": 76,
+   "kat": "Zemin kat",
+   "yas": 3,
+   "aciklama": "Cadde üzerinde, vitrin cepheli 76 m² dükkan. Kiracılıdır, yatırıma uygundur.",
+   "gorseller": [
+    "img/ic-bebek-salon.jpg",
+    "img/ic-mutfak.jpg"
+   ],
+   "lat": 40.96961,
+   "lng": 29.26149
+  },
+  {
+   "id": "ilan-8",
+   "baslik": "Mehmet Akif'te Satılık 3+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "İstanbul",
+   "ilce": "Sultanbeyli",
+   "mahalle": "Mehmet Akif",
+   "fiyat": 8350000,
+   "m2": 142,
+   "kat": "2. kat",
+   "yas": 4,
+   "aciklama": "Yeni yapılmış binada 142 m² 3+1 daire. Ankastre mutfak ve kapalı otopark mevcuttur.",
+   "gorseller": [
+    "img/ic-bitkili-salon.jpg",
+    "img/ic-yemek.jpg"
+   ],
+   "lat": 40.9584,
+   "lng": 29.26653,
+   "oda": "3+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  }
+ ]
+}

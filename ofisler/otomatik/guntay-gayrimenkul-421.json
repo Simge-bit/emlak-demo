@@ -1,0 +1,220 @@
+{
+ "klasor": "guntay-gayrimenkul-421",
+ "sablon": "klasik",
+ "ortak_gorsel": true,
+ "ofis": {
+  "ad": "Güntay Gayrimenkul",
+  "kisa": "Güntay",
+  "telefon": "0282 768 17 87",
+  "whatsapp": "",
+  "eposta": "",
+  "adres": "Ayaspaşa Mah., Çerkezköy Caddesi, Saray, Tekirdağ",
+  "yetki": "",
+  "renk": "#0F4C5C",
+  "temsili": true,
+  "kapak": "img/ev-beyaz-villa.jpg",
+  "tanitim": "Güntay Gayrimenkul, Saray merkezli olarak konut, işyeri ve arsa alım satım ve kiralama süreçlerinde danışmanlık hizmeti vermektedir.",
+  "hakkinda": "Saray ve çevresindeki portföyümüzle alıcı, satıcı ve kiracılara hizmet sunmaktayız.",
+  "aciklama": "Saray ve çevresinde satılık ve kiralık daire, işyeri ve arsa ilanları.",
+  "demoNot": "Bu sayfa Güntay Gayrimenkul için hazırlanmış bir tasarım önizlemesidir. İlanlar ve fotoğraflar temsilidir.",
+  "saatler": "Pazartesi - Cumartesi, 09.00 - 19.00"
+ },
+ "ofisler": [
+  {
+   "sehir": "Saray",
+   "adres": "Ayaspaşa Mah., Çerkezköy Caddesi, Saray, Tekirdağ",
+   "tel": "0282 768 17 87",
+   "lat": 41.43735,
+   "lng": 27.91835
+  }
+ ],
+ "danismanlar": [],
+ "istatistik": [],
+ "tarihce": [],
+ "yazilar": [],
+ "ilanlar": [
+  {
+   "id": "ilan-1",
+   "baslik": "Ayaspaşa'da Satılık 3+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "Tekirdağ",
+   "ilce": "Saray",
+   "mahalle": "Ayaspaşa",
+   "fiyat": 3450000,
+   "m2": 133,
+   "kat": "2. kat",
+   "yas": 6,
+   "aciklama": "Asansörlü binada, ara katta 133 m² 3+1 daire. Ebeveyn banyolu ve kapalı otoparklıdır. Toplu ulaşıma ve okullara yakındır.",
+   "gorseller": [
+    "img/ic-bitkili-salon.jpg",
+    "img/ic-mutfak.jpg"
+   ],
+   "lat": 41.43243,
+   "lng": 27.91979,
+   "oda": "3+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-2",
+   "baslik": "Ayaspaşa'da Satılık 2+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "Tekirdağ",
+   "ilce": "Saray",
+   "mahalle": "Ayaspaşa",
+   "fiyat": 3600000,
+   "m2": 104,
+   "kat": "1. kat",
+   "yas": 7,
+   "aciklama": "Bakımlı binada 104 m² 2+1 daire. Doğalgaz kombili ve balkonludur. Krediye uygundur.",
+   "gorseller": [
+    "img/ic-sari-koltuk.jpg",
+    "img/ic-beyaz-yatak.jpg"
+   ],
+   "lat": 41.42967,
+   "lng": 27.91979,
+   "oda": "2+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-3",
+   "baslik": "Ayaspaşa'da Satılık 4+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "Tekirdağ",
+   "ilce": "Saray",
+   "mahalle": "Ayaspaşa",
+   "fiyat": 4100000,
+   "m2": 159,
+   "kat": "4. kat",
+   "yas": 3,
+   "aciklama": "Site içinde 159 m² 4+1 daire. Geniş salon, iki banyo ve kapalı otopark bulunmaktadır.",
+   "gorseller": [
+    "img/ic-moda-salon.jpg",
+    "img/ic-cam-merdiven.jpg"
+   ],
+   "lat": 41.43954,
+   "lng": 27.92445,
+   "oda": "4+1",
+   "banyo": 2,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-4",
+   "baslik": "Ayaspaşa'da Kiralık 2+1 Daire",
+   "tip": "Kiralık",
+   "kategori": "Daire",
+   "il": "Tekirdağ",
+   "ilce": "Saray",
+   "mahalle": "Ayaspaşa",
+   "fiyat": 14000,
+   "m2": 95,
+   "kat": "2. kat",
+   "yas": 3,
+   "aciklama": "Ana caddeye yakın, 95 m² 2+1 daire. Doğalgaz kombili, aileye kiralıktır.",
+   "gorseller": [
+    "img/ic-ahsap-salon.jpg",
+    "img/ic-yemek.jpg"
+   ],
+   "lat": 41.43203,
+   "lng": 27.9113,
+   "oda": "2+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)",
+   "aidat": 600
+  },
+  {
+   "id": "ilan-5",
+   "baslik": "Ayaspaşa'da Satılık 1+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "Tekirdağ",
+   "ilce": "Saray",
+   "mahalle": "Ayaspaşa",
+   "fiyat": 1900000,
+   "m2": 61,
+   "kat": "5. kat",
+   "yas": 12,
+   "aciklama": "Yeni binada 61 m² 1+1 daire. Kira getirisi yüksek, yatırıma uygundur.",
+   "gorseller": [
+    "img/ic-bebek-salon.jpg",
+    "img/ic-beyaz-mutfak.jpg"
+   ],
+   "lat": 41.4347,
+   "lng": 27.90955,
+   "oda": "1+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-6",
+   "baslik": "Ayaspaşa'da Kiralık 3+1 Daire",
+   "tip": "Kiralık",
+   "kategori": "Daire",
+   "il": "Tekirdağ",
+   "ilce": "Saray",
+   "mahalle": "Ayaspaşa",
+   "fiyat": 22500,
+   "m2": 144,
+   "kat": "2. kat",
+   "yas": 4,
+   "aciklama": "Asansörlü binada 144 m² 3+1 daire. Aydınlık ve geniş balkonludur.",
+   "gorseller": [
+    "img/ic-gri-salon.jpg",
+    "img/ic-mutfak.jpg"
+   ],
+   "lat": 41.44401,
+   "lng": 27.9108,
+   "oda": "3+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)",
+   "aidat": 950
+  },
+  {
+   "id": "ilan-7",
+   "baslik": "Ayaspaşa'da Satılık Dükkan",
+   "tip": "Satılık",
+   "kategori": "Dükkan",
+   "il": "Tekirdağ",
+   "ilce": "Saray",
+   "mahalle": "Ayaspaşa",
+   "fiyat": 3000000,
+   "m2": 77,
+   "kat": "Zemin kat",
+   "yas": 10,
+   "aciklama": "Cadde üzerinde, vitrin cepheli 77 m² dükkan. Kiracılıdır, yatırıma uygundur.",
+   "gorseller": [
+    "img/ic-urla-salon.jpg",
+    "img/ic-beyaz-yatak.jpg"
+   ],
+   "lat": 41.4334,
+   "lng": 27.92001
+  },
+  {
+   "id": "ilan-8",
+   "baslik": "Ayaspaşa'da Satılık 3+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "Tekirdağ",
+   "ilce": "Saray",
+   "mahalle": "Ayaspaşa",
+   "fiyat": 4450000,
+   "m2": 137,
+   "kat": "4. kat",
+   "yas": 11,
+   "aciklama": "Yeni yapılmış binada 137 m² 3+1 daire. Ankastre mutfak ve kapalı otopark mevcuttur.",
+   "gorseller": [
+    "img/ic-genis-salon.jpg",
+    "img/ic-cam-merdiven.jpg"
+   ],
+   "lat": 41.43581,
+   "lng": 27.91101,
+   "oda": "3+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  }
+ ]
+}

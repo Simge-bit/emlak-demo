@@ -1,0 +1,220 @@
+{
+ "klasor": "rez-gayrimenkul",
+ "sablon": "klasik",
+ "ortak_gorsel": true,
+ "ofis": {
+  "ad": "Rez Gayrimenkul",
+  "kisa": "Rez",
+  "telefon": "0541 453 53 30",
+  "whatsapp": "905414535330",
+  "eposta": "",
+  "adres": "Barbaros Mah., Adnan Menderes Bulvarı No: 168/3, Yenişehir, Mersin",
+  "yetki": "",
+  "renk": "#2B3A55",
+  "temsili": true,
+  "kapak": "img/ev-havuzlu-villa.jpg",
+  "tanitim": "Rez Gayrimenkul, Yenişehir merkezli olarak konut, işyeri ve arsa alım satım ve kiralama süreçlerinde danışmanlık hizmeti vermektedir.",
+  "hakkinda": "Yenişehir ve çevresindeki portföyümüzle alıcı, satıcı ve kiracılara hizmet sunmaktayız.",
+  "aciklama": "Yenişehir ve çevresinde satılık ve kiralık daire, işyeri ve arsa ilanları.",
+  "demoNot": "Bu sayfa Rez Gayrimenkul için hazırlanmış bir tasarım önizlemesidir. İlanlar ve fotoğraflar temsilidir.",
+  "saatler": "Pazartesi - Cumartesi, 09.00 - 19.00"
+ },
+ "ofisler": [
+  {
+   "sehir": "Yenişehir",
+   "adres": "Barbaros Mah., Adnan Menderes Bulvarı No: 168/3, Yenişehir, Mersin",
+   "tel": "0541 453 53 30",
+   "lat": 36.77363,
+   "lng": 34.57145
+  }
+ ],
+ "danismanlar": [],
+ "istatistik": [],
+ "tarihce": [],
+ "yazilar": [],
+ "ilanlar": [
+  {
+   "id": "ilan-1",
+   "baslik": "Barbaros'ta Satılık 3+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "Mersin",
+   "ilce": "Yenişehir",
+   "mahalle": "Barbaros",
+   "fiyat": 3500000,
+   "m2": 122,
+   "kat": "6. kat",
+   "yas": 11,
+   "aciklama": "Asansörlü binada, ara katta 122 m² 3+1 daire. Ebeveyn banyolu ve kapalı otoparklıdır. Toplu ulaşıma ve okullara yakındır.",
+   "gorseller": [
+    "img/ic-sari-koltuk.jpg",
+    "img/ic-beyaz-mutfak.jpg"
+   ],
+   "lat": 36.77501,
+   "lng": 34.56228,
+   "oda": "3+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-2",
+   "baslik": "Barbaros'ta Satılık 2+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "Mersin",
+   "ilce": "Yenişehir",
+   "mahalle": "Barbaros",
+   "fiyat": 2600000,
+   "m2": 100,
+   "kat": "5. kat",
+   "yas": 10,
+   "aciklama": "Bakımlı binada 100 m² 2+1 daire. Doğalgaz kombili ve balkonludur. Krediye uygundur.",
+   "gorseller": [
+    "img/ic-bebek-salon.jpg",
+    "img/ic-yemek.jpg"
+   ],
+   "lat": 36.76984,
+   "lng": 34.57922,
+   "oda": "2+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-3",
+   "baslik": "Barbaros'ta Satılık 4+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "Mersin",
+   "ilce": "Yenişehir",
+   "mahalle": "Barbaros",
+   "fiyat": 4950000,
+   "m2": 173,
+   "kat": "4. kat",
+   "yas": 4,
+   "aciklama": "Site içinde 173 m² 4+1 daire. Geniş salon, iki banyo ve kapalı otopark bulunmaktadır.",
+   "gorseller": [
+    "img/ic-genis-salon.jpg",
+    "img/ic-cam-merdiven.jpg"
+   ],
+   "lat": 36.77539,
+   "lng": 34.5722,
+   "oda": "4+1",
+   "banyo": 2,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-4",
+   "baslik": "Barbaros'ta Kiralık 2+1 Daire",
+   "tip": "Kiralık",
+   "kategori": "Daire",
+   "il": "Mersin",
+   "ilce": "Yenişehir",
+   "mahalle": "Barbaros",
+   "fiyat": 18000,
+   "m2": 94,
+   "kat": "3. kat",
+   "yas": 13,
+   "aciklama": "Ana caddeye yakın, 94 m² 2+1 daire. Doğalgaz kombili, aileye kiralıktır.",
+   "gorseller": [
+    "img/ic-bitkili-salon.jpg",
+    "img/ic-beyaz-yatak.jpg"
+   ],
+   "lat": 36.77598,
+   "lng": 34.56925,
+   "oda": "2+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)",
+   "aidat": 450
+  },
+  {
+   "id": "ilan-5",
+   "baslik": "Barbaros'ta Satılık 1+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "Mersin",
+   "ilce": "Yenişehir",
+   "mahalle": "Barbaros",
+   "fiyat": 1900000,
+   "m2": 62,
+   "kat": "4. kat",
+   "yas": 11,
+   "aciklama": "Yeni binada 62 m² 1+1 daire. Kira getirisi yüksek, yatırıma uygundur.",
+   "gorseller": [
+    "img/ic-gri-salon.jpg",
+    "img/ic-mutfak.jpg"
+   ],
+   "lat": 36.77584,
+   "lng": 34.57575,
+   "oda": "1+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-6",
+   "baslik": "Barbaros'ta Kiralık 3+1 Daire",
+   "tip": "Kiralık",
+   "kategori": "Daire",
+   "il": "Mersin",
+   "ilce": "Yenişehir",
+   "mahalle": "Barbaros",
+   "fiyat": 23500,
+   "m2": 127,
+   "kat": "5. kat",
+   "yas": 16,
+   "aciklama": "Asansörlü binada 127 m² 3+1 daire. Aydınlık ve geniş balkonludur.",
+   "gorseller": [
+    "img/ic-ahsap-salon.jpg",
+    "img/ic-beyaz-mutfak.jpg"
+   ],
+   "lat": 36.76896,
+   "lng": 34.56538,
+   "oda": "3+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)",
+   "aidat": 950
+  },
+  {
+   "id": "ilan-7",
+   "baslik": "Barbaros'ta Satılık Dükkan",
+   "tip": "Satılık",
+   "kategori": "Dükkan",
+   "il": "Mersin",
+   "ilce": "Yenişehir",
+   "mahalle": "Barbaros",
+   "fiyat": 2600000,
+   "m2": 77,
+   "kat": "Zemin kat",
+   "yas": 6,
+   "aciklama": "Cadde üzerinde, vitrin cepheli 77 m² dükkan. Kiracılıdır, yatırıma uygundur.",
+   "gorseller": [
+    "img/ic-urla-salon.jpg",
+    "img/ic-yemek.jpg"
+   ],
+   "lat": 36.77368,
+   "lng": 34.56802
+  },
+  {
+   "id": "ilan-8",
+   "baslik": "Barbaros'ta Satılık 3+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "Mersin",
+   "ilce": "Yenişehir",
+   "mahalle": "Barbaros",
+   "fiyat": 3800000,
+   "m2": 139,
+   "kat": "3. kat",
+   "yas": 16,
+   "aciklama": "Yeni yapılmış binada 139 m² 3+1 daire. Ankastre mutfak ve kapalı otopark mevcuttur.",
+   "gorseller": [
+    "img/ic-moda-salon.jpg",
+    "img/ic-cam-merdiven.jpg"
+   ],
+   "lat": 36.76667,
+   "lng": 34.57782,
+   "oda": "3+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  }
+ ]
+}
