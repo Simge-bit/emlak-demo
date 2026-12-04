@@ -1,0 +1,220 @@
+{
+ "klasor": "ogretmen-emlak",
+ "sablon": "klasik",
+ "ortak_gorsel": true,
+ "ofis": {
+  "ad": "Öğretmen Emlak",
+  "kisa": "Öğretmen",
+  "telefon": "0242 344 73 44",
+  "whatsapp": "",
+  "eposta": "",
+  "adres": "Güzeloba Mah., Lara Caddesi, Güzelobah, Antalya",
+  "yetki": "",
+  "renk": "#2B3A55",
+  "temsili": true,
+  "kapak": "img/ev-havuzlu-villa.jpg",
+  "tanitim": "Öğretmen Emlak, Güzelobah merkezli olarak konut, işyeri ve arsa alım satım ve kiralama süreçlerinde danışmanlık hizmeti vermektedir.",
+  "hakkinda": "Güzelobah ve çevresindeki portföyümüzle alıcı, satıcı ve kiracılara hizmet sunmaktayız.",
+  "aciklama": "Güzelobah ve çevresinde satılık ve kiralık daire, işyeri ve arsa ilanları.",
+  "demoNot": "Bu sayfa Öğretmen Emlak için hazırlanmış bir tasarım önizlemesidir. İlanlar ve fotoğraflar temsilidir.",
+  "saatler": "Pazartesi - Cumartesi, 09.00 - 19.00"
+ },
+ "ofisler": [
+  {
+   "sehir": "Güzelobah",
+   "adres": "Güzeloba Mah., Lara Caddesi, Güzelobah, Antalya",
+   "tel": "0242 344 73 44",
+   "lat": 36.85295,
+   "lng": 30.80375
+  }
+ ],
+ "danismanlar": [],
+ "istatistik": [],
+ "tarihce": [],
+ "yazilar": [],
+ "ilanlar": [
+  {
+   "id": "ilan-1",
+   "baslik": "Güzeloba'da Satılık 3+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "Antalya",
+   "ilce": "Güzelobah",
+   "mahalle": "Güzeloba",
+   "fiyat": 7450000,
+   "m2": 130,
+   "kat": "6. kat",
+   "yas": 3,
+   "aciklama": "Asansörlü binada, ara katta 130 m² 3+1 daire. Ebeveyn banyolu ve kapalı otoparklıdır. Toplu ulaşıma ve okullara yakındır.",
+   "gorseller": [
+    "img/ic-gri-salon.jpg",
+    "img/ic-mutfak.jpg"
+   ],
+   "lat": 36.8557,
+   "lng": 30.79902,
+   "oda": "3+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-2",
+   "baslik": "Güzeloba'da Satılık 2+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "Antalya",
+   "ilce": "Güzelobah",
+   "mahalle": "Güzeloba",
+   "fiyat": 4500000,
+   "m2": 87,
+   "kat": "6. kat",
+   "yas": 6,
+   "aciklama": "Bakımlı binada 87 m² 2+1 daire. Doğalgaz kombili ve balkonludur. Krediye uygundur.",
+   "gorseller": [
+    "img/ic-ahsap-salon.jpg",
+    "img/ic-cam-merdiven.jpg"
+   ],
+   "lat": 36.85369,
+   "lng": 30.80922,
+   "oda": "2+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-3",
+   "baslik": "Güzeloba'da Satılık 4+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "Antalya",
+   "ilce": "Güzelobah",
+   "mahalle": "Güzeloba",
+   "fiyat": 8500000,
+   "m2": 187,
+   "kat": "2. kat",
+   "yas": 6,
+   "aciklama": "Site içinde 187 m² 4+1 daire. Geniş salon, iki banyo ve kapalı otopark bulunmaktadır.",
+   "gorseller": [
+    "img/ic-bebek-salon.jpg",
+    "img/ic-beyaz-mutfak.jpg"
+   ],
+   "lat": 36.85235,
+   "lng": 30.79535,
+   "oda": "4+1",
+   "banyo": 2,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-4",
+   "baslik": "Güzeloba'da Kiralık 2+1 Daire",
+   "tip": "Kiralık",
+   "kategori": "Daire",
+   "il": "Antalya",
+   "ilce": "Güzelobah",
+   "mahalle": "Güzeloba",
+   "fiyat": 26000,
+   "m2": 88,
+   "kat": "4. kat",
+   "yas": 13,
+   "aciklama": "Ana caddeye yakın, 88 m² 2+1 daire. Doğalgaz kombili, aileye kiralıktır.",
+   "gorseller": [
+    "img/ic-urla-salon.jpg",
+    "img/ic-yemek.jpg"
+   ],
+   "lat": 36.85286,
+   "lng": 30.79818,
+   "oda": "2+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)",
+   "aidat": 650
+  },
+  {
+   "id": "ilan-5",
+   "baslik": "Güzeloba'da Satılık 1+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "Antalya",
+   "ilce": "Güzelobah",
+   "mahalle": "Güzeloba",
+   "fiyat": 2650000,
+   "m2": 60,
+   "kat": "3. kat",
+   "yas": 7,
+   "aciklama": "Yeni binada 60 m² 1+1 daire. Kira getirisi yüksek, yatırıma uygundur.",
+   "gorseller": [
+    "img/ic-genis-salon.jpg",
+    "img/ic-beyaz-yatak.jpg"
+   ],
+   "lat": 36.84923,
+   "lng": 30.81125,
+   "oda": "1+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-6",
+   "baslik": "Güzeloba'da Kiralık 3+1 Daire",
+   "tip": "Kiralık",
+   "kategori": "Daire",
+   "il": "Antalya",
+   "ilce": "Güzelobah",
+   "mahalle": "Güzeloba",
+   "fiyat": 31000,
+   "m2": 129,
+   "kat": "1. kat",
+   "yas": 5,
+   "aciklama": "Asansörlü binada 129 m² 3+1 daire. Aydınlık ve geniş balkonludur.",
+   "gorseller": [
+    "img/ic-moda-salon.jpg",
+    "img/ic-mutfak.jpg"
+   ],
+   "lat": 36.84963,
+   "lng": 30.81111,
+   "oda": "3+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)",
+   "aidat": 650
+  },
+  {
+   "id": "ilan-7",
+   "baslik": "Güzeloba'da Satılık Dükkan",
+   "tip": "Satılık",
+   "kategori": "Dükkan",
+   "il": "Antalya",
+   "ilce": "Güzelobah",
+   "mahalle": "Güzeloba",
+   "fiyat": 3950000,
+   "m2": 65,
+   "kat": "Zemin kat",
+   "yas": 2,
+   "aciklama": "Cadde üzerinde, vitrin cepheli 65 m² dükkan. Kiracılıdır, yatırıma uygundur.",
+   "gorseller": [
+    "img/ic-sari-koltuk.jpg",
+    "img/ic-cam-merdiven.jpg"
+   ],
+   "lat": 36.84546,
+   "lng": 30.80683
+  },
+  {
+   "id": "ilan-8",
+   "baslik": "Güzeloba'da Satılık 3+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "Antalya",
+   "ilce": "Güzelobah",
+   "mahalle": "Güzeloba",
+   "fiyat": 6950000,
+   "m2": 143,
+   "kat": "3. kat",
+   "yas": 8,
+   "aciklama": "Yeni yapılmış binada 143 m² 3+1 daire. Ankastre mutfak ve kapalı otopark mevcuttur.",
+   "gorseller": [
+    "img/ic-bitkili-salon.jpg",
+    "img/ic-beyaz-mutfak.jpg"
+   ],
+   "lat": 36.85102,
+   "lng": 30.80422,
+   "oda": "3+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  }
+ ]
+}
