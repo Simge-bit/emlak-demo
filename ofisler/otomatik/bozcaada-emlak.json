@@ -1,0 +1,220 @@
+{
+ "klasor": "bozcaada-emlak",
+ "sablon": "klasik",
+ "ortak_gorsel": true,
+ "ofis": {
+  "ad": "Bozcaada Emlak",
+  "kisa": "Bozcaada",
+  "telefon": "0286 697 87 26",
+  "whatsapp": "",
+  "eposta": "",
+  "adres": "Cumhuriyet Mah., Bozcaada, Çanakkale",
+  "yetki": "",
+  "renk": "#283618",
+  "temsili": true,
+  "kapak": "img/ev-beyaz-villa.jpg",
+  "tanitim": "Bozcaada Emlak, Bozcaada merkezli olarak konut, işyeri ve arsa alım satım ve kiralama süreçlerinde danışmanlık hizmeti vermektedir.",
+  "hakkinda": "Bozcaada ve çevresindeki portföyümüzle alıcı, satıcı ve kiracılara hizmet sunmaktayız.",
+  "aciklama": "Bozcaada ve çevresinde satılık ve kiralık daire, işyeri ve arsa ilanları.",
+  "demoNot": "Bu sayfa Bozcaada Emlak için hazırlanmış bir tasarım önizlemesidir. İlanlar ve fotoğraflar temsilidir.",
+  "saatler": "Pazartesi - Cumartesi, 09.00 - 19.00"
+ },
+ "ofisler": [
+  {
+   "sehir": "Bozcaada",
+   "adres": "Cumhuriyet Mah., Bozcaada, Çanakkale",
+   "tel": "0286 697 87 26",
+   "lat": 39.83472,
+   "lng": 26.07
+  }
+ ],
+ "danismanlar": [],
+ "istatistik": [],
+ "tarihce": [],
+ "yazilar": [],
+ "ilanlar": [
+  {
+   "id": "ilan-1",
+   "baslik": "Cumhuriyet'te Satılık 3+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "Çanakkale",
+   "ilce": "Bozcaada",
+   "mahalle": "Cumhuriyet",
+   "fiyat": 2950000,
+   "m2": 113,
+   "kat": "6. kat",
+   "yas": 18,
+   "aciklama": "Asansörlü binada, ara katta 113 m² 3+1 daire. Ebeveyn banyolu ve kapalı otoparklıdır. Toplu ulaşıma ve okullara yakındır.",
+   "gorseller": [
+    "img/ic-genis-salon.jpg",
+    "img/ic-beyaz-mutfak.jpg"
+   ],
+   "lat": 39.83784,
+   "lng": 26.07033,
+   "oda": "3+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-2",
+   "baslik": "Alaybey'de Satılık 2+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "Çanakkale",
+   "ilce": "Bozcaada",
+   "mahalle": "Alaybey",
+   "fiyat": 1850000,
+   "m2": 85,
+   "kat": "6. kat",
+   "yas": 8,
+   "aciklama": "Bakımlı binada 85 m² 2+1 daire. Doğalgaz kombili ve balkonludur. Krediye uygundur.",
+   "gorseller": [
+    "img/ic-sari-koltuk.jpg",
+    "img/ic-yemek.jpg"
+   ],
+   "lat": 39.82978,
+   "lng": 26.07312,
+   "oda": "2+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-3",
+   "baslik": "Cumhuriyet'te Satılık 4+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "Çanakkale",
+   "ilce": "Bozcaada",
+   "mahalle": "Cumhuriyet",
+   "fiyat": 4200000,
+   "m2": 174,
+   "kat": "4. kat",
+   "yas": 15,
+   "aciklama": "Site içinde 174 m² 4+1 daire. Geniş salon, iki banyo ve kapalı otopark bulunmaktadır.",
+   "gorseller": [
+    "img/ic-urla-salon.jpg",
+    "img/ic-beyaz-yatak.jpg"
+   ],
+   "lat": 39.83366,
+   "lng": 26.07922,
+   "oda": "4+1",
+   "banyo": 2,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-4",
+   "baslik": "Alaybey'de Kiralık 2+1 Daire",
+   "tip": "Kiralık",
+   "kategori": "Daire",
+   "il": "Çanakkale",
+   "ilce": "Bozcaada",
+   "mahalle": "Alaybey",
+   "fiyat": 11500,
+   "m2": 91,
+   "kat": "6. kat",
+   "yas": 2,
+   "aciklama": "Ana caddeye yakın, 91 m² 2+1 daire. Doğalgaz kombili, aileye kiralıktır.",
+   "gorseller": [
+    "img/ic-ahsap-salon.jpg",
+    "img/ic-mutfak.jpg"
+   ],
+   "lat": 39.83745,
+   "lng": 26.07442,
+   "oda": "2+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)",
+   "aidat": 800
+  },
+  {
+   "id": "ilan-5",
+   "baslik": "Cumhuriyet'te Satılık 1+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "Çanakkale",
+   "ilce": "Bozcaada",
+   "mahalle": "Cumhuriyet",
+   "fiyat": 1450000,
+   "m2": 66,
+   "kat": "3. kat",
+   "yas": 10,
+   "aciklama": "Yeni binada 66 m² 1+1 daire. Kira getirisi yüksek, yatırıma uygundur.",
+   "gorseller": [
+    "img/ic-bebek-salon.jpg",
+    "img/ic-cam-merdiven.jpg"
+   ],
+   "lat": 39.83777,
+   "lng": 26.07173,
+   "oda": "1+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-6",
+   "baslik": "Alaybey'de Kiralık 3+1 Daire",
+   "tip": "Kiralık",
+   "kategori": "Daire",
+   "il": "Çanakkale",
+   "ilce": "Bozcaada",
+   "mahalle": "Alaybey",
+   "fiyat": 14000,
+   "m2": 118,
+   "kat": "5. kat",
+   "yas": 7,
+   "aciklama": "Asansörlü binada 118 m² 3+1 daire. Aydınlık ve geniş balkonludur.",
+   "gorseller": [
+    "img/ic-bitkili-salon.jpg",
+    "img/ic-beyaz-mutfak.jpg"
+   ],
+   "lat": 39.84271,
+   "lng": 26.07205,
+   "oda": "3+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)",
+   "aidat": 800
+  },
+  {
+   "id": "ilan-7",
+   "baslik": "Cumhuriyet'te Satılık Dükkan",
+   "tip": "Satılık",
+   "kategori": "Dükkan",
+   "il": "Çanakkale",
+   "ilce": "Bozcaada",
+   "mahalle": "Cumhuriyet",
+   "fiyat": 2000000,
+   "m2": 73,
+   "kat": "Zemin kat",
+   "yas": 17,
+   "aciklama": "Cadde üzerinde, vitrin cepheli 73 m² dükkan. Kiracılıdır, yatırıma uygundur.",
+   "gorseller": [
+    "img/ic-gri-salon.jpg",
+    "img/ic-yemek.jpg"
+   ],
+   "lat": 39.83015,
+   "lng": 26.07864
+  },
+  {
+   "id": "ilan-8",
+   "baslik": "Alaybey'de Satılık 3+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "Çanakkale",
+   "ilce": "Bozcaada",
+   "mahalle": "Alaybey",
+   "fiyat": 3500000,
+   "m2": 127,
+   "kat": "5. kat",
+   "yas": 3,
+   "aciklama": "Yeni yapılmış binada 127 m² 3+1 daire. Ankastre mutfak ve kapalı otopark mevcuttur.",
+   "gorseller": [
+    "img/ic-moda-salon.jpg",
+    "img/ic-beyaz-yatak.jpg"
+   ],
+   "lat": 39.82882,
+   "lng": 26.07886,
+   "oda": "3+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  }
+ ]
+}
