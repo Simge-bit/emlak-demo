@@ -1,0 +1,220 @@
+{
+ "klasor": "turkuaz-emlak",
+ "sablon": "klasik",
+ "ortak_gorsel": true,
+ "ofis": {
+  "ad": "Turkuaz Emlak",
+  "kisa": "Turkuaz",
+  "telefon": "0216 398 17 17",
+  "whatsapp": "",
+  "eposta": "",
+  "adres": "Adil Mah., Vahdet Caddesi, Sultanbeyli, İstanbul",
+  "yetki": "",
+  "renk": "#6B3E26",
+  "temsili": true,
+  "kapak": "img/ev-catili.jpg",
+  "tanitim": "Turkuaz Emlak, Sultanbeyli merkezli olarak konut, işyeri ve arsa alım satım ve kiralama süreçlerinde danışmanlık hizmeti vermektedir.",
+  "hakkinda": "Sultanbeyli ve çevresindeki portföyümüzle alıcı, satıcı ve kiracılara hizmet sunmaktayız.",
+  "aciklama": "Sultanbeyli ve çevresinde satılık ve kiralık daire, işyeri ve arsa ilanları.",
+  "demoNot": "Bu sayfa Turkuaz Emlak için hazırlanmış bir tasarım önizlemesidir. İlanlar ve fotoğraflar temsilidir.",
+  "saatler": "Pazartesi - Cumartesi, 09.00 - 19.00"
+ },
+ "ofisler": [
+  {
+   "sehir": "Sultanbeyli",
+   "adres": "Adil Mah., Vahdet Caddesi, Sultanbeyli, İstanbul",
+   "tel": "0216 398 17 17",
+   "lat": 40.97933,
+   "lng": 29.26416
+  }
+ ],
+ "danismanlar": [],
+ "istatistik": [],
+ "tarihce": [],
+ "yazilar": [],
+ "ilanlar": [
+  {
+   "id": "ilan-1",
+   "baslik": "Adil'de Satılık 3+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "İstanbul",
+   "ilce": "Sultanbeyli",
+   "mahalle": "Adil",
+   "fiyat": 7600000,
+   "m2": 121,
+   "kat": "2. kat",
+   "yas": 10,
+   "aciklama": "Asansörlü binada, ara katta 121 m² 3+1 daire. Ebeveyn banyolu ve kapalı otoparklıdır. Toplu ulaşıma ve okullara yakındır.",
+   "gorseller": [
+    "img/ic-urla-salon.jpg",
+    "img/ic-yemek.jpg"
+   ],
+   "lat": 40.98529,
+   "lng": 29.26136,
+   "oda": "3+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-2",
+   "baslik": "Osmangazi'de Satılık 2+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "İstanbul",
+   "ilce": "Sultanbeyli",
+   "mahalle": "Osmangazi",
+   "fiyat": 6100000,
+   "m2": 102,
+   "kat": "1. kat",
+   "yas": 6,
+   "aciklama": "Bakımlı binada 102 m² 2+1 daire. Doğalgaz kombili ve balkonludur. Krediye uygundur.",
+   "gorseller": [
+    "img/ic-ahsap-salon.jpg",
+    "img/ic-mutfak.jpg"
+   ],
+   "lat": 40.97779,
+   "lng": 29.26394,
+   "oda": "2+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-3",
+   "baslik": "Fatih'te Satılık 4+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "İstanbul",
+   "ilce": "Sultanbeyli",
+   "mahalle": "Fatih",
+   "fiyat": 8950000,
+   "m2": 161,
+   "kat": "2. kat",
+   "yas": 6,
+   "aciklama": "Site içinde 161 m² 4+1 daire. Geniş salon, iki banyo ve kapalı otopark bulunmaktadır.",
+   "gorseller": [
+    "img/ic-genis-salon.jpg",
+    "img/ic-beyaz-yatak.jpg"
+   ],
+   "lat": 40.98102,
+   "lng": 29.25472,
+   "oda": "4+1",
+   "banyo": 2,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-4",
+   "baslik": "Ahmet Yesevi'de Kiralık 2+1 Daire",
+   "tip": "Kiralık",
+   "kategori": "Daire",
+   "il": "İstanbul",
+   "ilce": "Sultanbeyli",
+   "mahalle": "Ahmet Yesevi",
+   "fiyat": 29000,
+   "m2": 96,
+   "kat": "5. kat",
+   "yas": 7,
+   "aciklama": "Ana caddeye yakın, 96 m² 2+1 daire. Doğalgaz kombili, aileye kiralıktır.",
+   "gorseller": [
+    "img/ic-moda-salon.jpg",
+    "img/ic-beyaz-mutfak.jpg"
+   ],
+   "lat": 40.97767,
+   "lng": 29.27309,
+   "oda": "2+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)",
+   "aidat": 1050
+  },
+  {
+   "id": "ilan-5",
+   "baslik": "Abdurrahmangazi'de Satılık 1+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "İstanbul",
+   "ilce": "Sultanbeyli",
+   "mahalle": "Abdurrahmangazi",
+   "fiyat": 3350000,
+   "m2": 54,
+   "kat": "1. kat",
+   "yas": 13,
+   "aciklama": "Yeni binada 54 m² 1+1 daire. Kira getirisi yüksek, yatırıma uygundur.",
+   "gorseller": [
+    "img/ic-sari-koltuk.jpg",
+    "img/ic-cam-merdiven.jpg"
+   ],
+   "lat": 40.97847,
+   "lng": 29.26456,
+   "oda": "1+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-6",
+   "baslik": "Adil'de Kiralık 3+1 Daire",
+   "tip": "Kiralık",
+   "kategori": "Daire",
+   "il": "İstanbul",
+   "ilce": "Sultanbeyli",
+   "mahalle": "Adil",
+   "fiyat": 42000,
+   "m2": 136,
+   "kat": "3. kat",
+   "yas": 6,
+   "aciklama": "Asansörlü binada 136 m² 3+1 daire. Aydınlık ve geniş balkonludur.",
+   "gorseller": [
+    "img/ic-bitkili-salon.jpg",
+    "img/ic-yemek.jpg"
+   ],
+   "lat": 40.97684,
+   "lng": 29.25458,
+   "oda": "3+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)",
+   "aidat": 900
+  },
+  {
+   "id": "ilan-7",
+   "baslik": "Osmangazi'de Satılık Dükkan",
+   "tip": "Satılık",
+   "kategori": "Dükkan",
+   "il": "İstanbul",
+   "ilce": "Sultanbeyli",
+   "mahalle": "Osmangazi",
+   "fiyat": 4150000,
+   "m2": 65,
+   "kat": "Zemin kat",
+   "yas": 2,
+   "aciklama": "Cadde üzerinde, vitrin cepheli 65 m² dükkan. Kiracılıdır, yatırıma uygundur.",
+   "gorseller": [
+    "img/ic-gri-salon.jpg",
+    "img/ic-mutfak.jpg"
+   ],
+   "lat": 40.97451,
+   "lng": 29.26748
+  },
+  {
+   "id": "ilan-8",
+   "baslik": "Fatih'te Satılık 3+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "İstanbul",
+   "ilce": "Sultanbeyli",
+   "mahalle": "Fatih",
+   "fiyat": 9300000,
+   "m2": 133,
+   "kat": "2. kat",
+   "yas": 13,
+   "aciklama": "Yeni yapılmış binada 133 m² 3+1 daire. Ankastre mutfak ve kapalı otopark mevcuttur.",
+   "gorseller": [
+    "img/ic-bebek-salon.jpg",
+    "img/ic-beyaz-yatak.jpg"
+   ],
+   "lat": 40.98024,
+   "lng": 29.25696,
+   "oda": "3+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  }
+ ]
+}
