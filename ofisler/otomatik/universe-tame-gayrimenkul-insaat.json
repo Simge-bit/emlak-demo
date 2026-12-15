@@ -1,0 +1,220 @@
+{
+ "klasor": "universe-tame-gayrimenkul-insaat",
+ "sablon": "klasik",
+ "ortak_gorsel": true,
+ "ofis": {
+  "ad": "UNİVERSE TAME GAYRİMENKUL İNŞAAT",
+  "kisa": "UNİVERSE",
+  "telefon": "0222 408 70 71",
+  "whatsapp": "",
+  "eposta": "",
+  "adres": "Hacı Seyit Mah., Duatepe Sokak No: 16/B, Tepebaşı, Eskişehir",
+  "yetki": "",
+  "renk": "#1F2D5C",
+  "temsili": true,
+  "kapak": "img/ev-beyaz-villa.jpg",
+  "tanitim": "UNİVERSE TAME GAYRİMENKUL İNŞAAT, Tepebaşı merkezli olarak konut, işyeri ve arsa alım satım ve kiralama süreçlerinde danışmanlık hizmeti vermektedir.",
+  "hakkinda": "Tepebaşı ve çevresindeki portföyümüzle alıcı, satıcı ve kiracılara hizmet sunmaktayız.",
+  "aciklama": "Tepebaşı ve çevresinde satılık ve kiralık daire, işyeri ve arsa ilanları.",
+  "demoNot": "Bu sayfa UNİVERSE TAME GAYRİMENKUL İNŞAAT için hazırlanmış bir tasarım önizlemesidir. İlanlar ve fotoğraflar temsilidir.",
+  "saatler": "Pazartesi - Cumartesi, 09.00 - 19.00"
+ },
+ "ofisler": [
+  {
+   "sehir": "Tepebaşı",
+   "adres": "Hacı Seyit Mah., Duatepe Sokak No: 16/B, Tepebaşı, Eskişehir",
+   "tel": "0222 408 70 71",
+   "lat": 39.78189,
+   "lng": 30.52378
+  }
+ ],
+ "danismanlar": [],
+ "istatistik": [],
+ "tarihce": [],
+ "yazilar": [],
+ "ilanlar": [
+  {
+   "id": "ilan-1",
+   "baslik": "Hacı Seyit'te Satılık 3+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "Eskişehir",
+   "ilce": "Tepebaşı",
+   "mahalle": "Hacı Seyit",
+   "fiyat": 3050000,
+   "m2": 116,
+   "kat": "1. kat",
+   "yas": 2,
+   "aciklama": "Asansörlü binada, ara katta 116 m² 3+1 daire. Ebeveyn banyolu ve kapalı otoparklıdır. Toplu ulaşıma ve okullara yakındır.",
+   "gorseller": [
+    "img/ic-bebek-salon.jpg",
+    "img/ic-cam-merdiven.jpg"
+   ],
+   "lat": 39.78976,
+   "lng": 30.52307,
+   "oda": "3+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-2",
+   "baslik": "Sütlüce'de Satılık 2+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "Eskişehir",
+   "ilce": "Tepebaşı",
+   "mahalle": "Sütlüce",
+   "fiyat": 2600000,
+   "m2": 89,
+   "kat": "3. kat",
+   "yas": 4,
+   "aciklama": "Bakımlı binada 89 m² 2+1 daire. Doğalgaz kombili ve balkonludur. Krediye uygundur.",
+   "gorseller": [
+    "img/ic-genis-salon.jpg",
+    "img/ic-beyaz-mutfak.jpg"
+   ],
+   "lat": 39.78337,
+   "lng": 30.51424,
+   "oda": "2+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-3",
+   "baslik": "Zafer'de Satılık 4+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "Eskişehir",
+   "ilce": "Tepebaşı",
+   "mahalle": "Zafer",
+   "fiyat": 4550000,
+   "m2": 165,
+   "kat": "6. kat",
+   "yas": 6,
+   "aciklama": "Site içinde 165 m² 4+1 daire. Geniş salon, iki banyo ve kapalı otopark bulunmaktadır.",
+   "gorseller": [
+    "img/ic-ahsap-salon.jpg",
+    "img/ic-mutfak.jpg"
+   ],
+   "lat": 39.78149,
+   "lng": 30.52533,
+   "oda": "4+1",
+   "banyo": 2,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-4",
+   "baslik": "Esentepe'de Kiralık 2+1 Daire",
+   "tip": "Kiralık",
+   "kategori": "Daire",
+   "il": "Eskişehir",
+   "ilce": "Tepebaşı",
+   "mahalle": "Esentepe",
+   "fiyat": 12500,
+   "m2": 87,
+   "kat": "1. kat",
+   "yas": 6,
+   "aciklama": "Ana caddeye yakın, 87 m² 2+1 daire. Doğalgaz kombili, aileye kiralıktır.",
+   "gorseller": [
+    "img/ic-bitkili-salon.jpg",
+    "img/ic-beyaz-yatak.jpg"
+   ],
+   "lat": 39.78308,
+   "lng": 30.52156,
+   "oda": "2+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)",
+   "aidat": 400
+  },
+  {
+   "id": "ilan-5",
+   "baslik": "Kumlubel'de Satılık 1+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "Eskişehir",
+   "ilce": "Tepebaşı",
+   "mahalle": "Kumlubel",
+   "fiyat": 1650000,
+   "m2": 59,
+   "kat": "5. kat",
+   "yas": 18,
+   "aciklama": "Yeni binada 59 m² 1+1 daire. Kira getirisi yüksek, yatırıma uygundur.",
+   "gorseller": [
+    "img/ic-moda-salon.jpg",
+    "img/ic-yemek.jpg"
+   ],
+   "lat": 39.77975,
+   "lng": 30.53085,
+   "oda": "1+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-6",
+   "baslik": "Hacı Seyit'te Kiralık 3+1 Daire",
+   "tip": "Kiralık",
+   "kategori": "Daire",
+   "il": "Eskişehir",
+   "ilce": "Tepebaşı",
+   "mahalle": "Hacı Seyit",
+   "fiyat": 20500,
+   "m2": 134,
+   "kat": "4. kat",
+   "yas": 3,
+   "aciklama": "Asansörlü binada 134 m² 3+1 daire. Aydınlık ve geniş balkonludur.",
+   "gorseller": [
+    "img/ic-urla-salon.jpg",
+    "img/ic-cam-merdiven.jpg"
+   ],
+   "lat": 39.7814,
+   "lng": 30.5222,
+   "oda": "3+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)",
+   "aidat": 1150
+  },
+  {
+   "id": "ilan-7",
+   "baslik": "Sütlüce'de Satılık Dükkan",
+   "tip": "Satılık",
+   "kategori": "Dükkan",
+   "il": "Eskişehir",
+   "ilce": "Tepebaşı",
+   "mahalle": "Sütlüce",
+   "fiyat": 2150000,
+   "m2": 75,
+   "kat": "Zemin kat",
+   "yas": 10,
+   "aciklama": "Cadde üzerinde, vitrin cepheli 75 m² dükkan. Kiracılıdır, yatırıma uygundur.",
+   "gorseller": [
+    "img/ic-sari-koltuk.jpg",
+    "img/ic-beyaz-mutfak.jpg"
+   ],
+   "lat": 39.77917,
+   "lng": 30.51946
+  },
+  {
+   "id": "ilan-8",
+   "baslik": "Zafer'de Satılık 3+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "Eskişehir",
+   "ilce": "Tepebaşı",
+   "mahalle": "Zafer",
+   "fiyat": 4550000,
+   "m2": 142,
+   "kat": "1. kat",
+   "yas": 18,
+   "aciklama": "Yeni yapılmış binada 142 m² 3+1 daire. Ankastre mutfak ve kapalı otopark mevcuttur.",
+   "gorseller": [
+    "img/ic-gri-salon.jpg",
+    "img/ic-mutfak.jpg"
+   ],
+   "lat": 39.78648,
+   "lng": 30.52522,
+   "oda": "3+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  }
+ ]
+}

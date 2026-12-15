@@ -1,0 +1,220 @@
+{
+ "klasor": "startkey-lotus-gayrimenkul",
+ "sablon": "klasik",
+ "ortak_gorsel": true,
+ "ofis": {
+  "ad": "Startkey Lotus Gayrimenkul",
+  "kisa": "Startkey",
+  "telefon": "0258 502 22 21",
+  "whatsapp": "",
+  "eposta": "",
+  "adres": "Gerzele Mah., Hakkı Dereköylü Caddesi No: 22, Merkezefendi, Denizli",
+  "yetki": "",
+  "renk": "#5B2A86",
+  "temsili": true,
+  "kapak": "img/ev-modern-villa.jpg",
+  "tanitim": "Startkey Lotus Gayrimenkul, Merkezefendi merkezli olarak konut, işyeri ve arsa alım satım ve kiralama süreçlerinde danışmanlık hizmeti vermektedir.",
+  "hakkinda": "Merkezefendi ve çevresindeki portföyümüzle alıcı, satıcı ve kiracılara hizmet sunmaktayız.",
+  "aciklama": "Merkezefendi ve çevresinde satılık ve kiralık daire, işyeri ve arsa ilanları.",
+  "demoNot": "Bu sayfa Startkey Lotus Gayrimenkul için hazırlanmış bir tasarım önizlemesidir. İlanlar ve fotoğraflar temsilidir.",
+  "saatler": "Pazartesi - Cumartesi, 09.00 - 19.00"
+ },
+ "ofisler": [
+  {
+   "sehir": "Merkezefendi",
+   "adres": "Gerzele Mah., Hakkı Dereköylü Caddesi No: 22, Merkezefendi, Denizli",
+   "tel": "0258 502 22 21",
+   "lat": 37.74826,
+   "lng": 29.05577
+  }
+ ],
+ "danismanlar": [],
+ "istatistik": [],
+ "tarihce": [],
+ "yazilar": [],
+ "ilanlar": [
+  {
+   "id": "ilan-1",
+   "baslik": "Gerzele'de Satılık 3+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "Denizli",
+   "ilce": "Merkezefendi",
+   "mahalle": "Gerzele",
+   "fiyat": 3300000,
+   "m2": 138,
+   "kat": "3. kat",
+   "yas": 14,
+   "aciklama": "Asansörlü binada, ara katta 138 m² 3+1 daire. Ebeveyn banyolu ve kapalı otoparklıdır. Toplu ulaşıma ve okullara yakındır.",
+   "gorseller": [
+    "img/ic-gri-salon.jpg",
+    "img/ic-yemek.jpg"
+   ],
+   "lat": 37.75516,
+   "lng": 29.06025,
+   "oda": "3+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-2",
+   "baslik": "Servergazi'de Satılık 2+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "Denizli",
+   "ilce": "Merkezefendi",
+   "mahalle": "Servergazi",
+   "fiyat": 2650000,
+   "m2": 103,
+   "kat": "5. kat",
+   "yas": 17,
+   "aciklama": "Bakımlı binada 103 m² 2+1 daire. Doğalgaz kombili ve balkonludur. Krediye uygundur.",
+   "gorseller": [
+    "img/ic-moda-salon.jpg",
+    "img/ic-cam-merdiven.jpg"
+   ],
+   "lat": 37.74553,
+   "lng": 29.05082,
+   "oda": "2+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-3",
+   "baslik": "Gerzele'de Satılık 4+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "Denizli",
+   "ilce": "Merkezefendi",
+   "mahalle": "Gerzele",
+   "fiyat": 3400000,
+   "m2": 156,
+   "kat": "3. kat",
+   "yas": 13,
+   "aciklama": "Site içinde 156 m² 4+1 daire. Geniş salon, iki banyo ve kapalı otopark bulunmaktadır.",
+   "gorseller": [
+    "img/ic-sari-koltuk.jpg",
+    "img/ic-beyaz-yatak.jpg"
+   ],
+   "lat": 37.74668,
+   "lng": 29.06149,
+   "oda": "4+1",
+   "banyo": 2,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-4",
+   "baslik": "Servergazi'de Kiralık 2+1 Daire",
+   "tip": "Kiralık",
+   "kategori": "Daire",
+   "il": "Denizli",
+   "ilce": "Merkezefendi",
+   "mahalle": "Servergazi",
+   "fiyat": 11000,
+   "m2": 84,
+   "kat": "3. kat",
+   "yas": 11,
+   "aciklama": "Ana caddeye yakın, 84 m² 2+1 daire. Doğalgaz kombili, aileye kiralıktır.",
+   "gorseller": [
+    "img/ic-bitkili-salon.jpg",
+    "img/ic-beyaz-mutfak.jpg"
+   ],
+   "lat": 37.74305,
+   "lng": 29.04815,
+   "oda": "2+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)",
+   "aidat": 650
+  },
+  {
+   "id": "ilan-5",
+   "baslik": "Gerzele'de Satılık 1+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "Denizli",
+   "ilce": "Merkezefendi",
+   "mahalle": "Gerzele",
+   "fiyat": 1750000,
+   "m2": 65,
+   "kat": "3. kat",
+   "yas": 10,
+   "aciklama": "Yeni binada 65 m² 1+1 daire. Kira getirisi yüksek, yatırıma uygundur.",
+   "gorseller": [
+    "img/ic-ahsap-salon.jpg",
+    "img/ic-mutfak.jpg"
+   ],
+   "lat": 37.75467,
+   "lng": 29.05185,
+   "oda": "1+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-6",
+   "baslik": "Servergazi'de Kiralık 3+1 Daire",
+   "tip": "Kiralık",
+   "kategori": "Daire",
+   "il": "Denizli",
+   "ilce": "Merkezefendi",
+   "mahalle": "Servergazi",
+   "fiyat": 18000,
+   "m2": 135,
+   "kat": "1. kat",
+   "yas": 8,
+   "aciklama": "Asansörlü binada 135 m² 3+1 daire. Aydınlık ve geniş balkonludur.",
+   "gorseller": [
+    "img/ic-genis-salon.jpg",
+    "img/ic-yemek.jpg"
+   ],
+   "lat": 37.74308,
+   "lng": 29.06011,
+   "oda": "3+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)",
+   "aidat": 400
+  },
+  {
+   "id": "ilan-7",
+   "baslik": "Gerzele'de Satılık Dükkan",
+   "tip": "Satılık",
+   "kategori": "Dükkan",
+   "il": "Denizli",
+   "ilce": "Merkezefendi",
+   "mahalle": "Gerzele",
+   "fiyat": 1850000,
+   "m2": 73,
+   "kat": "Zemin kat",
+   "yas": 8,
+   "aciklama": "Cadde üzerinde, vitrin cepheli 73 m² dükkan. Kiracılıdır, yatırıma uygundur.",
+   "gorseller": [
+    "img/ic-bebek-salon.jpg",
+    "img/ic-cam-merdiven.jpg"
+   ],
+   "lat": 37.74158,
+   "lng": 29.05076
+  },
+  {
+   "id": "ilan-8",
+   "baslik": "Servergazi'de Satılık 3+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "Denizli",
+   "ilce": "Merkezefendi",
+   "mahalle": "Servergazi",
+   "fiyat": 4000000,
+   "m2": 139,
+   "kat": "4. kat",
+   "yas": 5,
+   "aciklama": "Yeni yapılmış binada 139 m² 3+1 daire. Ankastre mutfak ve kapalı otopark mevcuttur.",
+   "gorseller": [
+    "img/ic-urla-salon.jpg",
+    "img/ic-beyaz-yatak.jpg"
+   ],
+   "lat": 37.75201,
+   "lng": 29.06298,
+   "oda": "3+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  }
+ ]
+}
