@@ -1,0 +1,220 @@
+{
+ "klasor": "tutku-emlak",
+ "sablon": "klasik",
+ "ortak_gorsel": true,
+ "ofis": {
+  "ad": "Tutku Emlak",
+  "kisa": "Tutku",
+  "telefon": "0312 223 06 73",
+  "whatsapp": "",
+  "eposta": "",
+  "adres": "Yukarı Bahçelievler Mah., 70. Sokak No: 34B, Çankaya, Ankara",
+  "yetki": "",
+  "renk": "#1F2D5C",
+  "temsili": true,
+  "kapak": "img/ev-beyaz-villa.jpg",
+  "tanitim": "Tutku Emlak, Çankaya merkezli olarak konut, işyeri ve arsa alım satım ve kiralama süreçlerinde danışmanlık hizmeti vermektedir.",
+  "hakkinda": "Çankaya ve çevresindeki portföyümüzle alıcı, satıcı ve kiracılara hizmet sunmaktayız.",
+  "aciklama": "Çankaya ve çevresinde satılık ve kiralık daire, işyeri ve arsa ilanları.",
+  "demoNot": "Bu sayfa Tutku Emlak için hazırlanmış bir tasarım önizlemesidir. İlanlar ve fotoğraflar temsilidir.",
+  "saatler": "Pazartesi - Cumartesi, 09.00 - 19.00"
+ },
+ "ofisler": [
+  {
+   "sehir": "Çankaya",
+   "adres": "Yukarı Bahçelievler Mah., 70. Sokak No: 34B, Çankaya, Ankara",
+   "tel": "0312 223 06 73",
+   "lat": 39.92192,
+   "lng": 32.82417
+  }
+ ],
+ "danismanlar": [],
+ "istatistik": [],
+ "tarihce": [],
+ "yazilar": [],
+ "ilanlar": [
+  {
+   "id": "ilan-1",
+   "baslik": "Yukarı Bahçelievler'de Satılık 3+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "Ankara",
+   "ilce": "Çankaya",
+   "mahalle": "Yukarı Bahçelievler",
+   "fiyat": 4050000,
+   "m2": 128,
+   "kat": "5. kat",
+   "yas": 14,
+   "aciklama": "Asansörlü binada, ara katta 128 m² 3+1 daire. Ebeveyn banyolu ve kapalı otoparklıdır. Toplu ulaşıma ve okullara yakındır.",
+   "gorseller": [
+    "img/ic-gri-salon.jpg",
+    "img/ic-beyaz-mutfak.jpg"
+   ],
+   "lat": 39.92801,
+   "lng": 32.82365,
+   "oda": "3+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-2",
+   "baslik": "Beştepe'de Satılık 2+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "Ankara",
+   "ilce": "Çankaya",
+   "mahalle": "Beştepe",
+   "fiyat": 3250000,
+   "m2": 90,
+   "kat": "5. kat",
+   "yas": 4,
+   "aciklama": "Bakımlı binada 90 m² 2+1 daire. Doğalgaz kombili ve balkonludur. Krediye uygundur.",
+   "gorseller": [
+    "img/ic-ahsap-salon.jpg",
+    "img/ic-mutfak.jpg"
+   ],
+   "lat": 39.92559,
+   "lng": 32.82594,
+   "oda": "2+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-3",
+   "baslik": "Emniyet'te Satılık 4+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "Ankara",
+   "ilce": "Çankaya",
+   "mahalle": "Emniyet",
+   "fiyat": 5850000,
+   "m2": 181,
+   "kat": "6. kat",
+   "yas": 15,
+   "aciklama": "Site içinde 181 m² 4+1 daire. Geniş salon, iki banyo ve kapalı otopark bulunmaktadır.",
+   "gorseller": [
+    "img/ic-sari-koltuk.jpg",
+    "img/ic-yemek.jpg"
+   ],
+   "lat": 39.92834,
+   "lng": 32.82518,
+   "oda": "4+1",
+   "banyo": 2,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-4",
+   "baslik": "Gazi'de Kiralık 2+1 Daire",
+   "tip": "Kiralık",
+   "kategori": "Daire",
+   "il": "Ankara",
+   "ilce": "Çankaya",
+   "mahalle": "Gazi",
+   "fiyat": 22000,
+   "m2": 99,
+   "kat": "4. kat",
+   "yas": 7,
+   "aciklama": "Ana caddeye yakın, 99 m² 2+1 daire. Doğalgaz kombili, aileye kiralıktır.",
+   "gorseller": [
+    "img/ic-bitkili-salon.jpg",
+    "img/ic-beyaz-yatak.jpg"
+   ],
+   "lat": 39.9259,
+   "lng": 32.83206,
+   "oda": "2+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)",
+   "aidat": 400
+  },
+  {
+   "id": "ilan-5",
+   "baslik": "Kızılay'da Satılık 1+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "Ankara",
+   "ilce": "Çankaya",
+   "mahalle": "Kızılay",
+   "fiyat": 2050000,
+   "m2": 61,
+   "kat": "6. kat",
+   "yas": 9,
+   "aciklama": "Yeni binada 61 m² 1+1 daire. Kira getirisi yüksek, yatırıma uygundur.",
+   "gorseller": [
+    "img/ic-genis-salon.jpg",
+    "img/ic-cam-merdiven.jpg"
+   ],
+   "lat": 39.91697,
+   "lng": 32.82528,
+   "oda": "1+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  },
+  {
+   "id": "ilan-6",
+   "baslik": "Yukarı Bahçelievler'de Kiralık 3+1 Daire",
+   "tip": "Kiralık",
+   "kategori": "Daire",
+   "il": "Ankara",
+   "ilce": "Çankaya",
+   "mahalle": "Yukarı Bahçelievler",
+   "fiyat": 26500,
+   "m2": 137,
+   "kat": "1. kat",
+   "yas": 18,
+   "aciklama": "Asansörlü binada 137 m² 3+1 daire. Aydınlık ve geniş balkonludur.",
+   "gorseller": [
+    "img/ic-bebek-salon.jpg",
+    "img/ic-beyaz-mutfak.jpg"
+   ],
+   "lat": 39.92653,
+   "lng": 32.82926,
+   "oda": "3+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)",
+   "aidat": 950
+  },
+  {
+   "id": "ilan-7",
+   "baslik": "Beştepe'de Satılık Dükkan",
+   "tip": "Satılık",
+   "kategori": "Dükkan",
+   "il": "Ankara",
+   "ilce": "Çankaya",
+   "mahalle": "Beştepe",
+   "fiyat": 3300000,
+   "m2": 78,
+   "kat": "Zemin kat",
+   "yas": 16,
+   "aciklama": "Cadde üzerinde, vitrin cepheli 78 m² dükkan. Kiracılıdır, yatırıma uygundur.",
+   "gorseller": [
+    "img/ic-urla-salon.jpg",
+    "img/ic-mutfak.jpg"
+   ],
+   "lat": 39.9196,
+   "lng": 32.82982
+  },
+  {
+   "id": "ilan-8",
+   "baslik": "Emniyet'te Satılık 3+1 Daire",
+   "tip": "Satılık",
+   "kategori": "Daire",
+   "il": "Ankara",
+   "ilce": "Çankaya",
+   "mahalle": "Emniyet",
+   "fiyat": 5600000,
+   "m2": 156,
+   "kat": "5. kat",
+   "yas": 14,
+   "aciklama": "Yeni yapılmış binada 156 m² 3+1 daire. Ankastre mutfak ve kapalı otopark mevcuttur.",
+   "gorseller": [
+    "img/ic-moda-salon.jpg",
+    "img/ic-yemek.jpg"
+   ],
+   "lat": 39.92284,
+   "lng": 32.82921,
+   "oda": "3+1",
+   "banyo": 1,
+   "isitma": "Kombi (doğalgaz)"
+  }
+ ]
+}
